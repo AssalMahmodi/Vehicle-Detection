@@ -1,0 +1,7 @@
+ultralytics>=8.2
+wandb
+pandas
+matplotlib
+reportlab
+pyyaml
+pillow
